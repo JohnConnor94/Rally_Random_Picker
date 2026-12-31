@@ -13,7 +13,7 @@
         <MudExpansionPanel KeepContentAlive="false">
             <TitleContent>
                 @L["PoolGroupTitle", Title, included, keys.Length].Value
-                @if (keys.All(Catalog.Dlc.Contains))
+                @if (keys.All(Data.Catalog.Dlc.Contains))
                 {
                     <MudChip T="string" Size="Size.Small" Class="my-0">DLC</MudChip>
                 }
@@ -23,7 +23,7 @@
                 {
                     var key = item.Key;
                     <MudCheckBox T="bool" Disabled="@Data.IsLocked(key)" Value="@Data.IsIncluded(key)" ValueChanged="@(v => SetAsync(key, v))" Label="@item.Label" Dense="true">
-                        <DlcLabel Key="@key" />
+                        <DlcLabel Catalog="Data.Catalog" Key="@key" />
                     </MudCheckBox>
                 }
             </ChildContent>
@@ -34,7 +34,7 @@
 @code {
     [Parameter, EditorRequired] public string Title { get; set; } = "";
     [Parameter, EditorRequired] public (string Key, string Label)[] Items { get; set; } = [];
-    [Parameter, EditorRequired] public AppData Data { get; set; } = null!;
+    [Parameter, EditorRequired] public GameData Data { get; set; } = null!;
     [Parameter] public EventCallback OnChanged { get; set; }
 
     // Ignores the value the checkbox sends: a mixed or off group turns on, an all-on group turns off.

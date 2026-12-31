@@ -5,12 +5,12 @@
 @inject IJSRuntime JS
 @inject IStringLocalizer<Strings> L
 
-<MudThemeProvider @ref="_theme" @bind-IsDarkMode="_dark" ObserveSystemDarkModeChange="@(State.Data.Theme == AppTheme.System)" />
+<MudThemeProvider @ref="_theme" @bind-IsDarkMode="_dark" ObserveSystemDarkModeChange="@(State.Settings.Theme == AppTheme.System)" />
 <MudPopoverProvider />
 
 <MudLayout>
     <MudAppBar Elevation="1">
-        <MudText Typo="Typo.h6" Class="mr-2" Style="white-space:nowrap">DR2<span class="d-none d-sm-inline"> Random Picker</span></MudText>
+        <MudText Typo="Typo.h6" Class="mr-2" Style="white-space:nowrap">Rally<span class="d-none d-sm-inline"> Random Picker</span></MudText>
         <MudSpacer />
         <MudSelect T="string" Value="Ui.Code" ValueChanged="OnLanguageChangedAsync" Label="@L["Language"].Value" aria-label="@L["Language"].Value" Variant="Variant.Outlined" Margin="Margin.Dense" Class="language-select mr-2">
             @foreach (var c in Localization.Supported)
@@ -18,7 +18,7 @@
                 <MudSelectItem T="string" Value="@c.Code"><span class="language"><img src="flags/@(c.Code).svg" alt="" width="21" height="14" /><span>@c.NativeName</span></span></MudSelectItem>
             }
         </MudSelect>
-        <MudToggleGroup T="AppTheme" Value="State.Data.Theme" ValueChanged="OnThemeChangedAsync" Color="Color.Inherit" Class="theme-toggle" aria-label="@L["Theme"].Value">
+        <MudToggleGroup T="AppTheme" Value="State.Settings.Theme" ValueChanged="OnThemeChangedAsync" Color="Color.Inherit" Class="theme-toggle" aria-label="@L["Theme"].Value">
             <MudToggleItem T="AppTheme" Value="AppTheme.Dark" aria-label="@L["Theme_Dark"].Value" title="@L["Theme_Dark"].Value"><MudIcon Icon="@Icons.Material.Filled.DarkMode" /></MudToggleItem>
             <MudToggleItem T="AppTheme" Value="AppTheme.Light" aria-label="@L["Theme_Light"].Value" title="@L["Theme_Light"].Value"><MudIcon Icon="@Icons.Material.Filled.LightMode" /></MudToggleItem>
             <MudToggleItem T="AppTheme" Value="AppTheme.System" aria-label="@L["Theme_System"].Value" title="@L["Theme_System"].Value"><MudIcon Icon="@Icons.Material.Filled.SettingsBrightness" /></MudToggleItem>
@@ -42,7 +42,7 @@
 
     private async Task ApplyThemeAsync()
     {
-        _dark = State.Data.Theme switch
+        _dark = State.Settings.Theme switch
         {
             AppTheme.Dark => true,
             AppTheme.Light => false,
@@ -53,16 +53,16 @@
 
     private async Task OnThemeChangedAsync(AppTheme theme)
     {
-        State.Data.Theme = theme;
-        await State.SaveAsync();
+        State.Settings.Theme = theme;
+        await State.SaveSettingsAsync();
         await ApplyThemeAsync();
     }
 
     private async Task OnLanguageChangedAsync(string code)
     {
         Ui.SetLanguage(code);
-        State.Data.Culture = code;
+        State.Settings.Culture = code;
         await JS.InvokeVoidAsync("document.documentElement.setAttribute", "lang", code);
-        await State.SaveAsync();
+        await State.SaveSettingsAsync();
     }
 }

@@ -44,13 +44,22 @@
   <data name="Language" xml:space="preserve"><value>言語</value></data>
   <data name="Discipline_Rally" xml:space="preserve"><value>ラリー</value></data>
   <data name="Discipline_Rallycross" xml:space="preserve"><value>ラリークロス</value></data>
+  <data name="Discipline_Hillclimb" xml:space="preserve"><value>ヒルクライム</value></data>
   <data name="Surface_Dry" xml:space="preserve"><value>ドライ</value></data>
   <data name="Surface_Wet" xml:space="preserve"><value>ウェット</value></data>
   <data name="Surface_Snow" xml:space="preserve"><value>雪</value></data>
+  <data name="Surface_Ice" xml:space="preserve"><value>アイス</value></data>
   <data name="Time_Daytime" xml:space="preserve"><value>日中</value></data>
   <data name="Time_Sunset" xml:space="preserve"><value>夕焼け</value></data>
   <data name="Time_Dusk" xml:space="preserve"><value>薄暮</value></data>
   <data name="Time_Night" xml:space="preserve"><value>夜</value></data>
+  <data name="Time_Morning" xml:space="preserve"><value>朝</value></data>
+  <data name="Time_Midday" xml:space="preserve"><value>正午</value></data>
+  <data name="Time_Afternoon" xml:space="preserve"><value>午後</value></data>
+  <data name="Season_Spring" xml:space="preserve"><value>春</value></data>
+  <data name="Season_Summer" xml:space="preserve"><value>夏</value></data>
+  <data name="Season_Autumn" xml:space="preserve"><value>秋</value></data>
+  <data name="Season_Winter" xml:space="preserve"><value>冬</value></data>
   <data name="Weather_Clear" xml:space="preserve"><value>快晴</value></data>
   <data name="Weather_PartlyCloudy" xml:space="preserve"><value>一部曇り</value></data>
   <data name="Weather_Cloudy" xml:space="preserve"><value>曇り</value></data>
@@ -62,6 +71,15 @@
   <data name="Weather_HeavyRain" xml:space="preserve"><value>激しい雨</value></data>
   <data name="Weather_LightSnow" xml:space="preserve"><value>弱い雪</value></data>
   <data name="Weather_HeavySnow" xml:space="preserve"><value>激しい雪</value></data>
+  <data name="Weather_Sunny" xml:space="preserve"><value>晴れ</value></data>
+  <data name="Weather_Mist" xml:space="preserve"><value>もや</value></data>
+  <data name="Weather_Snow" xml:space="preserve"><value>雪</value></data>
+  <data name="Weather_LightClouds" xml:space="preserve"><value>薄い雲</value></data>
+  <data name="Weather_HeavyClouds" xml:space="preserve"><value>濃い雲</value></data>
+  <data name="Weather_LightFog" xml:space="preserve"><value>薄い霧</value></data>
+  <data name="Weather_HeavyFog" xml:space="preserve"><value>濃い霧</value></data>
+  <data name="Weather_Storm" xml:space="preserve"><value>嵐</value></data>
+  <data name="Weather_Blizzard" xml:space="preserve"><value>吹雪</value></data>
   <data name="Country_Argentina" xml:space="preserve"><value>アルゼンチン</value></data>
   <data name="Country_Australia" xml:space="preserve"><value>オーストラリア</value></data>
   <data name="Country_NewZealand" xml:space="preserve"><value>ニュージーランド</value></data>
@@ -84,4 +102,17 @@
   <data name="Country_Norway" xml:space="preserve"><value>ノルウェー</value></data>
   <data name="Country_Portugal" xml:space="preserve"><value>ポルトガル</value></data>
   <data name="Country_SouthAfrica" xml:space="preserve"><value>南アフリカ</value></data>
+  <data name="Country_Italy" xml:space="preserve"><value>イタリア</value></data>
+  <data name="Country_Mexico" xml:space="preserve"><value>メキシコ</value></data>
+  <data name="Country_Croatia" xml:space="preserve"><value>クロアチア</value></data>
+  <data name="Country_Kenya" xml:space="preserve"><value>ケニア</value></data>
+  <data name="Country_Estonia" xml:space="preserve"><value>エストニア</value></data>
+  <data name="Country_Chile" xml:space="preserve"><value>チリ</value></data>
+  <data name="Country_Japan" xml:space="preserve"><value>日本</value></data>
+  <data name="Country_CentralEurope" xml:space="preserve"><value>中央ヨーロッパ</value></data>
+  <data name="Country_Mediterraneo" xml:space="preserve"><value>Mediterraneo</value></data>
+  <data name="Country_Pacifico" xml:space="preserve"><value>Pacifico</value></data>
+  <data name="Country_Oceania" xml:space="preserve"><value>Oceania</value></data>
+  <data name="Country_Scandia" xml:space="preserve"><value>Scandia</value></data>
+  <data name="Country_Iberia" xml:space="preserve"><value>Iberia</value></data>
 </root>

@@ -1,10 +1,10 @@
-# DR2 Random Picker
+# Rally Random Picker
 
 Can't decide what to drive in **DiRT Rally 2.0**? Press one button and get a random car, random tracks and random conditions, then set up the event in the game.
 
 **Try it online: <https://johnconnor94.github.io/DR2_Random_Picker/>**
 
-DR2 Random Picker is a small web app that runs entirely in your browser. There is no account and no server-side data: your settings and history stay in your browser's local storage.
+Rally Random Picker is a small web app that runs entirely in your browser. Each game has its own tab, settings and history. There is no account and no server-side data: your settings and history stay in your browser's local storage.
 
 > [!NOTE]
 > **This project was written with the help of AI.** The code, translations and data were produced with an AI assistant. Automated tests cover the draw logic, the catalog and the translations, but mistakes are possible.
@@ -88,11 +88,12 @@ Fork the repository and change whatever you like. These are good places to start
 
 | To change | Edit |
 |---|---|
-| Cars, classes, tracks, distances, DLC labels, weather presets | `src/DR2RandomPicker/Catalog.cs` |
+| Cars, classes, tracks, distances, DLC labels, weather presets | `src/DR2RandomPicker/DirtRally2.cs` |
+| List of games and order of the tabs | `src/DR2RandomPicker/Games.cs` |
 | Draw and reroll rules | `src/DR2RandomPicker/Picker.cs` |
 | Texts and translations | `src/DR2RandomPicker/Resources/Strings*.resx` |
 | List of languages | `src/DR2RandomPicker/Localization.cs` and `src/DR2RandomPicker/wwwroot/flags/` |
-| Page and layout | `src/DR2RandomPicker/Pages/Home.razor` and `src/DR2RandomPicker/Layout/MainLayout.razor` |
+| Page and layout | `src/DR2RandomPicker/Components/GamePicker.razor`, `src/DR2RandomPicker/Pages/Home.razor` and `src/DR2RandomPicker/Layout/MainLayout.razor` |
 | Styles | `src/DR2RandomPicker/wwwroot/css/app.css` |
 
 Run `dotnet test` after your changes. Some tests check the exact contents of the catalog, so update them when you add or remove cars and tracks.
@@ -114,9 +115,9 @@ The workflow in `.github/workflows/deploy.yml` tests and publishes the app on ev
 
 ## Data sources
 
-The game data in `Catalog.cs` was collected from the websites and projects below. Thank you to everyone who maintains them.
+The game data was collected from the websites and projects below. Thank you to everyone who maintains them.
 
-### Websites
+### DiRT Rally 2.0
 
 | Source | Used for |
 |---|---|
@@ -132,15 +133,18 @@ The game data in `Catalog.cs` was collected from the websites and projects below
 | [Motor Sport Magazine: car list](https://www.motorsportmagazine.com/articles/news/dirt-rally-20-car-list/) | Cross-check of DLC cars |
 | [Horizon Forge: car list](https://horizonforgeofficial.wordpress.com/2025/08/27/dirt-rally-2-car-list/) | Cross-check of DLC cars |
 
-### Software projects
-
 | Project | Used for |
 |---|---|
 | [winrid/dirtforever](https://github.com/winrid/dirtforever) | Time of day, weather and surface presets for each location, from [`conditions_by_location.json`](https://github.com/winrid/dirtforever/blob/HEAD/data/verified/conditions_by_location.json) |
 | [NickP-Github/Dirt-Rally-2.0-Stage-Generator](https://github.com/NickP-Github/Dirt-Rally-2.0-Stage-Generator) | Consulted as an existing stage generator |
+
+### Flags
+
+| Project | Used for |
+|---|---|
 | [country-flag-icons](https://gitlab.com/catamphetamine/country-flag-icons) | Flag images, MIT license. The English flag combines its US and UK flags |
 
-Sources sometimes disagree, so small differences from the game are possible. If something is wrong, fix it in `Catalog.cs`.
+Sources sometimes disagree, so small differences from the game are possible. If something is wrong, fix it in the data file of that game.
 
 ## Disclaimer
 

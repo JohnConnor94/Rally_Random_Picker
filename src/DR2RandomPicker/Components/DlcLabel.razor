@@ -4,5 +4,6 @@
 }
 
 @code {
+    [Parameter, EditorRequired] public Catalog Catalog { get; set; } = null!;
     [Parameter, EditorRequired] public string Key { get; set; } = "";
 }

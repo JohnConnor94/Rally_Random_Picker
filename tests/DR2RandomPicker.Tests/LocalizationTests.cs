@@ -48,7 +48,8 @@ public class LocalizationTests
         expected.AddRange(Enum.GetNames<Surface>().Select(n => $"Surface_{n}"));
         expected.AddRange(Enum.GetNames<TimeOfDay>().Select(n => $"Time_{n}"));
         expected.AddRange(Enum.GetNames<Weather>().Select(n => $"Weather_{n}"));
-        expected.AddRange(Catalog.Tracks.Select(t => t.Country).Distinct().Select(c => $"Country_{c}"));
+        expected.AddRange(Enum.GetNames<Season>().Select(n => $"Season_{n}"));
+        expected.AddRange(Games.All.SelectMany(c => c.Tracks).Select(t => t.Country).Distinct().Select(c => $"Country_{c}"));
 
         Assert.All(expected, k => Assert.True(en.ContainsKey(k), k));
     }

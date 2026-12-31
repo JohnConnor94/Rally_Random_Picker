@@ -20,7 +20,7 @@ var state = host.Services.GetRequiredService<AppState>();
 await state.LoadAsync();
 
 var browser = await js.InvokeAsync<string>("eval", "navigator.language");
-var code = Localization.Resolve(state.Data.Culture, browser);
+var code = Localization.Resolve(state.Settings.Culture, browser);
 host.Services.GetRequiredService<UiStrings>().SetLanguage(code);
 await js.InvokeVoidAsync("document.documentElement.setAttribute", "lang", code);
 

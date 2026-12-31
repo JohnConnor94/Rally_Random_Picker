@@ -44,13 +44,22 @@
   <data name="Language" xml:space="preserve"><value>Language</value></data>
   <data name="Discipline_Rally" xml:space="preserve"><value>Rally</value></data>
   <data name="Discipline_Rallycross" xml:space="preserve"><value>Rallycross</value></data>
+  <data name="Discipline_Hillclimb" xml:space="preserve"><value>Hillclimb</value></data>
   <data name="Surface_Dry" xml:space="preserve"><value>Dry</value></data>
   <data name="Surface_Wet" xml:space="preserve"><value>Wet</value></data>
   <data name="Surface_Snow" xml:space="preserve"><value>Snow</value></data>
+  <data name="Surface_Ice" xml:space="preserve"><value>Ice</value></data>
   <data name="Time_Daytime" xml:space="preserve"><value>Daytime</value></data>
   <data name="Time_Sunset" xml:space="preserve"><value>Sunset</value></data>
   <data name="Time_Dusk" xml:space="preserve"><value>Dusk</value></data>
   <data name="Time_Night" xml:space="preserve"><value>Night</value></data>
+  <data name="Time_Morning" xml:space="preserve"><value>Morning</value></data>
+  <data name="Time_Midday" xml:space="preserve"><value>Midday</value></data>
+  <data name="Time_Afternoon" xml:space="preserve"><value>Afternoon</value></data>
+  <data name="Season_Spring" xml:space="preserve"><value>Spring</value></data>
+  <data name="Season_Summer" xml:space="preserve"><value>Summer</value></data>
+  <data name="Season_Autumn" xml:space="preserve"><value>Autumn</value></data>
+  <data name="Season_Winter" xml:space="preserve"><value>Winter</value></data>
   <data name="Weather_Clear" xml:space="preserve"><value>Clear</value></data>
   <data name="Weather_PartlyCloudy" xml:space="preserve"><value>Partly cloudy</value></data>
   <data name="Weather_Cloudy" xml:space="preserve"><value>Cloudy</value></data>
@@ -62,6 +71,15 @@
   <data name="Weather_HeavyRain" xml:space="preserve"><value>Heavy rain</value></data>
   <data name="Weather_LightSnow" xml:space="preserve"><value>Light snow</value></data>
   <data name="Weather_HeavySnow" xml:space="preserve"><value>Heavy snow</value></data>
+  <data name="Weather_Sunny" xml:space="preserve"><value>Sunny</value></data>
+  <data name="Weather_Mist" xml:space="preserve"><value>Mist</value></data>
+  <data name="Weather_Snow" xml:space="preserve"><value>Snow</value></data>
+  <data name="Weather_LightClouds" xml:space="preserve"><value>Light clouds</value></data>
+  <data name="Weather_HeavyClouds" xml:space="preserve"><value>Heavy clouds</value></data>
+  <data name="Weather_LightFog" xml:space="preserve"><value>Light fog</value></data>
+  <data name="Weather_HeavyFog" xml:space="preserve"><value>Heavy fog</value></data>
+  <data name="Weather_Storm" xml:space="preserve"><value>Storm</value></data>
+  <data name="Weather_Blizzard" xml:space="preserve"><value>Blizzard</value></data>
   <data name="Country_Argentina" xml:space="preserve"><value>Argentina</value></data>
   <data name="Country_Australia" xml:space="preserve"><value>Australia</value></data>
   <data name="Country_NewZealand" xml:space="preserve"><value>New Zealand</value></data>
@@ -84,4 +102,17 @@
   <data name="Country_Norway" xml:space="preserve"><value>Norway</value></data>
   <data name="Country_Portugal" xml:space="preserve"><value>Portugal</value></data>
   <data name="Country_SouthAfrica" xml:space="preserve"><value>South Africa</value></data>
+  <data name="Country_Italy" xml:space="preserve"><value>Italy</value></data>
+  <data name="Country_Mexico" xml:space="preserve"><value>Mexico</value></data>
+  <data name="Country_Croatia" xml:space="preserve"><value>Croatia</value></data>
+  <data name="Country_Kenya" xml:space="preserve"><value>Kenya</value></data>
+  <data name="Country_Estonia" xml:space="preserve"><value>Estonia</value></data>
+  <data name="Country_Chile" xml:space="preserve"><value>Chile</value></data>
+  <data name="Country_Japan" xml:space="preserve"><value>Japan</value></data>
+  <data name="Country_CentralEurope" xml:space="preserve"><value>Central Europe</value></data>
+  <data name="Country_Mediterraneo" xml:space="preserve"><value>Mediterraneo</value></data>
+  <data name="Country_Pacifico" xml:space="preserve"><value>Pacifico</value></data>
+  <data name="Country_Oceania" xml:space="preserve"><value>Oceania</value></data>
+  <data name="Country_Scandia" xml:space="preserve"><value>Scandia</value></data>
+  <data name="Country_Iberia" xml:space="preserve"><value>Iberia</value></data>
 </root>

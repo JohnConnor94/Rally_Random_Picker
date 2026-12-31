@@ -2,20 +2,28 @@ namespace DR2RandomPicker.Tests;
 
 public class CatalogTests
 {
+    public static IEnumerable<object[]> Ids() => Games.All.Select(c => new object[] { c.Id });
+
+    private static Catalog Game(string id) => Games.All.Single(c => c.Id == id);
+
     [Fact]
     public void Counts_match_the_plan()
     {
-        Assert.Equal(82, Catalog.Cars.Length);
-        Assert.Equal(19, Catalog.Classes.Length);
-        Assert.Equal(169, Catalog.Tracks.Length);
+        Assert.Equal(82, DirtRally2.Catalog.Cars.Length);
+        Assert.Equal(19, DirtRally2.Catalog.Classes.Length);
+        Assert.Equal(169, DirtRally2.Catalog.Tracks.Length);
+        Assert.Equal(13, DirtRally2.Catalog.MaxCountries);
+        Assert.Equal(12, DirtRally2.Catalog.MaxTracksPerCountry);
     }
 
-    [Fact]
-    public void Keys_are_unique()
+    [Theory]
+    [MemberData(nameof(Ids))]
+    public void Keys_are_unique(string id)
     {
-        Assert.Equal(Catalog.Cars.Length, Catalog.Cars.Select(c => c.Key).Distinct().Count());
-        Assert.Equal(Catalog.Tracks.Length, Catalog.Tracks.Select(t => t.Key).Distinct().Count());
-        Assert.Equal(Catalog.Classes.Length, Catalog.Classes.Select(c => c.Key).Distinct().Count());
+        var catalog = Game(id);
+        Assert.Equal(catalog.Cars.Length, catalog.Cars.Select(c => c.Key).Distinct().Count());
+        Assert.Equal(catalog.Tracks.Length, catalog.Tracks.Select(t => t.Key).Distinct().Count());
+        Assert.Equal(catalog.Classes.Length, catalog.Classes.Select(c => c.Key).Distinct().Count());
     }
 
     [Fact]
@@ -33,22 +41,29 @@ public class CatalogTests
             ("Höljes", 1.2m),
         ];
 
-        Assert.All(expected, e => Assert.Equal(e.Km, Catalog.Tracks.Single(t => t.Name == e.Name).Km));
-        Assert.All(Catalog.Tracks, t => Assert.True(t.Km > 0, t.Key));
+        Assert.All(expected, e => Assert.Equal(e.Km, DirtRally2.Catalog.Tracks.Single(t => t.Name == e.Name).Km));
+        Assert.All(DirtRally2.Catalog.Tracks, t => Assert.True(t.Km > 0, t.Key));
+    }
+
+    [Theory]
+    [MemberData(nameof(Ids))]
+    public void Known_distances_are_positive(string id)
+    {
+        Assert.All(Game(id).Tracks.Where(t => t.Km is not null), t => Assert.True(t.Km > 0, t.Key));
     }
 
     [Fact]
     public void Dlc_covers_exactly_the_content_sold_separately()
     {
         // 4 Group B RWD, 3 F2, 8 up to 2000cc, 4 RX Group B, 9 RX 2019, Legacy RS, 911 RGT.
-        Assert.Equal(30, Catalog.Cars.Count(c => Catalog.Dlc.Contains(c.Key)));
+        Assert.Equal(30, DirtRally2.Catalog.Cars.Count(c => DirtRally2.Catalog.Dlc.Contains(c.Key)));
         // 7 rally countries of 12 stages, 5 rallycross circuits.
-        Assert.Equal(89, Catalog.Tracks.Count(t => Catalog.Dlc.Contains(t.Key)));
+        Assert.Equal(89, DirtRally2.Catalog.Tracks.Count(t => DirtRally2.Catalog.Dlc.Contains(t.Key)));
         // A class is marked only when all its cars are.
-        Assert.All(Catalog.Classes, k => Assert.Equal(
-            Catalog.Cars.Where(c => c.Class == k).All(c => Catalog.Dlc.Contains(c.Key)), Catalog.Dlc.Contains(k.Key)));
+        Assert.All(DirtRally2.Catalog.Classes, k => Assert.Equal(
+            DirtRally2.Catalog.Cars.Where(c => c.Class == k).All(c => DirtRally2.Catalog.Dlc.Contains(c.Key)), DirtRally2.Catalog.Dlc.Contains(k.Key)));
         // Same names or countries on both sides of the line.
-        IEnumerable<string> dlc = Catalog.Dlc;
+        IEnumerable<string> dlc = DirtRally2.Catalog.Dlc;
         Assert.Contains("car|Rallycross|RX Supercars 2019|Peugeot 208 WRX", dlc);
         Assert.DoesNotContain("car|Rallycross|RX Supercars|Peugeot 208 WRX", dlc);
         Assert.Contains("track|Rallycross|England|Lydden Hill", dlc);
@@ -56,22 +71,26 @@ public class CatalogTests
         Assert.DoesNotContain("track|Rallycross|Sweden|Höljes", dlc);
     }
 
-    [Fact]
-    public void Every_car_belongs_to_a_listed_class()
+    [Theory]
+    [MemberData(nameof(Ids))]
+    public void Every_car_belongs_to_a_listed_class(string id)
     {
-        Assert.All(Catalog.Cars, c => Assert.Contains(c.Class, Catalog.Classes));
+        var catalog = Game(id);
+        Assert.All(catalog.Cars, c => Assert.Contains(c.Class, catalog.Classes));
     }
 
-    [Fact]
-    public void Every_rally_country_has_a_preset_and_every_track_resolves_conditions()
+    [Theory]
+    [MemberData(nameof(Ids))]
+    public void Every_track_has_conditions(string id)
     {
-        Assert.All(Catalog.Tracks, t => Assert.NotEmpty(Catalog.ConditionsFor(t)));
+        var catalog = Game(id);
+        Assert.All(catalog.Tracks, t => Assert.NotEmpty(catalog.ConditionsFor(t)));
     }
 
     [Fact]
     public void Rallycross_circuit_without_country_preset_uses_default()
     {
-        var spain = Catalog.Tracks.Single(t => t.Discipline == Discipline.Rallycross && t.Country == "Spain");
-        Assert.Equal(Catalog.ConditionsFor(spain), Catalog.ConditionsFor(Catalog.Tracks.Single(t => t.Country == "Belgium")));
+        var spain = DirtRally2.Catalog.Tracks.Single(t => t.Discipline == Discipline.Rallycross && t.Country == "Spain");
+        Assert.Equal(DirtRally2.Catalog.ConditionsFor(spain), DirtRally2.Catalog.ConditionsFor(DirtRally2.Catalog.Tracks.Single(t => t.Country == "Belgium")));
     }
 }
