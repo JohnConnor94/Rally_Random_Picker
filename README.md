@@ -1,6 +1,6 @@
 # Rally Random Picker
 
-Can't decide what to drive in **DiRT Rally**, **DiRT Rally 2.0** or **Assetto Corsa Rally**? Press one button and get a random car, random tracks and random conditions, then set up the event in the game.
+Can't decide what to drive in **DiRT Rally**, **DiRT Rally 2.0**, **Assetto Corsa Rally** or **EA SPORTS WRC**? Press one button and get a random car, random tracks and random conditions, then set up the event in the game.
 
 **Try it online: <https://johnconnor94.github.io/DR2_Random_Picker/>**
 
@@ -25,7 +25,7 @@ Don't like part of the result? Reroll only the car, one country or one track, an
 
 ### Features
 
-- **Full catalog**: DiRT Rally 2.0 has 82 cars in 19 classes, 156 rally stages in 13 countries and 13 rallycross circuits. DiRT Rally has 46 cars in 15 classes and 92 tracks in 6 countries, rallycross and hillclimb. Assetto Corsa Rally (Early Access 0.7) has 20 cars in 14 classes and 60 tracks in 6 countries. Track distances are included.
+- **Full catalog**: DiRT Rally 2.0 has 82 cars in 19 classes, 156 rally stages in 13 countries and 13 rallycross circuits. DiRT Rally has 46 cars in 15 classes and 92 tracks in 6 countries, rallycross and hillclimb. Assetto Corsa Rally (Early Access 0.7) has 20 cars in 14 classes and 60 tracks in 6 countries. EA SPORTS WRC has 100 cars in 20 classes and 264 tracks in 20 countries, with DLC labeled. Track distances are included.
 - **Your own pool**: include or exclude disciplines, classes, countries, single cars and single tracks.
 - **DLC filter**: DLC content is labeled, and one switch excludes all of it. Your manual choices come back when you turn the switch off.
 - **No repeats**: a car and track combination that has been drawn does not come up again until you clear the history.
@@ -91,6 +91,7 @@ Fork the repository and change whatever you like. These are good places to start
 | Cars, classes, tracks, distances, DLC labels, weather presets | `src/DR2RandomPicker/DirtRally2.cs` |
 | Cars, classes, tracks, distances and presets of DiRT Rally | `src/DR2RandomPicker/DirtRally1.cs` |
 | Cars, classes, stages, distances and conditions of Assetto Corsa Rally | `src/DR2RandomPicker/AssettoCorsaRally.cs` |
+| Cars, classes, stages, distances, DLC and seasons of EA SPORTS WRC | `src/DR2RandomPicker/EaSportsWrc.cs` |
 | List of games and order of the tabs | `src/DR2RandomPicker/Games.cs` |
 | Draw and reroll rules | `src/DR2RandomPicker/Picker.cs` |
 | Texts and translations | `src/DR2RandomPicker/Resources/Strings*.resx` |
@@ -160,6 +161,21 @@ Data is for Early Access 0.7 (November 2026). Later updates add cars and stages.
 | [PitSetup: rally setups](https://pitsetup.com/en/setups/rally/) | Cross-check of stage names |
 | [SoloX: Assetto Corsa Rally](https://solox.gg/assetto-corsa-rally/) | Cross-check |
 | [VictorLab75/AssettoCorsaRally-Launcher](https://github.com/VictorLab75/AssettoCorsaRally-Launcher) | Consulted for the names of the weather types; no code or text used |
+
+### EA SPORTS WRC
+
+Data is for the game's public release and its DLC listed below. Weather and seasons are checked against one community source; if the game refuses a combination, the rule in `EaSportsWrc.cs` is the one to change.
+
+| Source | Used for |
+|---|---|
+| [WRCsetups: EA SPORTS WRC cars](https://wrcsetups.com/ea-sports-wrc/cars) | Cars, classes |
+| [WRCsetups: EA SPORTS WRC stages](https://wrcsetups.com/ea-sports-wrc/stages) | Stages, distances |
+| `ids.json` from the game's telemetry files | Official names |
+| [EA: EA SPORTS WRC car list](https://www.ea.com/games/ea-sports-wrc/wrc-24/news/ea-sports-wrc-car-list) | DLC cars |
+| [EA: DLC Le Maestros](https://www.ea.com/games/ea-sports-wrc/wrc-24/news/dlc-lemaestros) | DLC stages |
+| [EA: DLC Hard Chargers](https://www.ea.com/games/ea-sports-wrc/wrc-24/news/dlc-hardchargers) | DLC stages |
+| [XCLHove/ea-wrc-club-manager](https://github.com/XCLHove/ea-wrc-club-manager) (MIT) | Names of seasons, times and weather |
+| [ikashana/EA-SPORTS-WRC-CN-Patch](https://github.com/ikashana/EA-SPORTS-WRC-CN-Patch) (MIT) | Names of seasons, times and weather |
 
 ### Flags
 
