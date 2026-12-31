@@ -1,6 +1,6 @@
 # Rally Random Picker
 
-Can't decide what to drive in **DiRT Rally** or **DiRT Rally 2.0**? Press one button and get a random car, random tracks and random conditions, then set up the event in the game.
+Can't decide what to drive in **DiRT Rally**, **DiRT Rally 2.0** or **Assetto Corsa Rally**? Press one button and get a random car, random tracks and random conditions, then set up the event in the game.
 
 **Try it online: <https://johnconnor94.github.io/DR2_Random_Picker/>**
 
@@ -25,7 +25,7 @@ Don't like part of the result? Reroll only the car, one country or one track, an
 
 ### Features
 
-- **Full catalog**: DiRT Rally 2.0 has 82 cars in 19 classes, 156 rally stages in 13 countries and 13 rallycross circuits. DiRT Rally has 46 cars in 15 classes and 92 tracks in 6 countries, rallycross and hillclimb. Track distances are included.
+- **Full catalog**: DiRT Rally 2.0 has 82 cars in 19 classes, 156 rally stages in 13 countries and 13 rallycross circuits. DiRT Rally has 46 cars in 15 classes and 92 tracks in 6 countries, rallycross and hillclimb. Assetto Corsa Rally (Early Access 0.7) has 20 cars in 14 classes and 60 tracks in 6 countries. Track distances are included.
 - **Your own pool**: include or exclude disciplines, classes, countries, single cars and single tracks.
 - **DLC filter**: DLC content is labeled, and one switch excludes all of it. Your manual choices come back when you turn the switch off.
 - **No repeats**: a car and track combination that has been drawn does not come up again until you clear the history.
@@ -90,6 +90,7 @@ Fork the repository and change whatever you like. These are good places to start
 |---|---|
 | Cars, classes, tracks, distances, DLC labels, weather presets | `src/DR2RandomPicker/DirtRally2.cs` |
 | Cars, classes, tracks, distances and presets of DiRT Rally | `src/DR2RandomPicker/DirtRally1.cs` |
+| Cars, classes, stages, distances and conditions of Assetto Corsa Rally | `src/DR2RandomPicker/AssettoCorsaRally.cs` |
 | List of games and order of the tabs | `src/DR2RandomPicker/Games.cs` |
 | Draw and reroll rules | `src/DR2RandomPicker/Picker.cs` |
 | Texts and translations | `src/DR2RandomPicker/Resources/Strings*.resx` |
@@ -147,6 +148,18 @@ The game data was collected from the websites and projects below. Thank you to e
 | [DiRT Wiki: DiRT Rally](https://dirt.fandom.com/wiki/DiRT_Rally) | Cars, Finland and Sweden distances |
 | [Overtake.gg: DiRT Rally cars and tracks folder names](https://www.overtake.gg/threads/dirt-rally-cars-tracks-folder-names-list.104727/) | Cars and tracks |
 | [mikosans: DiRT Rally](https://mikosans.web.fc2.com/game/dirt-rally.html) | Time and weather presets, tracks, cars |
+
+### Assetto Corsa Rally
+
+Data is for Early Access 0.7 (November 2026). Later updates add cars and stages.
+
+| Source | Used for |
+|---|---|
+| [Traxion: Assetto Corsa Rally car list](https://traxion.gg/assetto-corsa-rally-car-list/) | Cars, classes |
+| [Traxion: Assetto Corsa Rally stage list](https://traxion.gg/assetto-corsa-rally-stage-list/) | Stages, distances |
+| [PitSetup: rally setups](https://pitsetup.com/en/setups/rally/) | Cross-check of stage names |
+| [SoloX: Assetto Corsa Rally](https://solox.gg/assetto-corsa-rally/) | Cross-check |
+| [VictorLab75/AssettoCorsaRally-Launcher](https://github.com/VictorLab75/AssettoCorsaRally-Launcher) | Consulted for the names of the weather types; no code or text used |
 
 ### Flags
 
