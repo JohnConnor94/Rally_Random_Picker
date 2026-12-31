@@ -1,8 +1,8 @@
-name: dr2-random-picker
+name: rally-random-picker
 services:
   web:
     build: .
-    image: dr2-random-picker
+    image: rally-random-picker
     ports:
       - "127.0.0.1:8080:80"
     restart: unless-stopped
