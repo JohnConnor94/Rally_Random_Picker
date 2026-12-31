@@ -1,0 +1,13 @@
+name: dr2-random-picker
+services:
+  web:
+    build: .
+    image: dr2-random-picker
+    ports:
+      - "127.0.0.1:8080:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/"]
+      interval: 2s
+      timeout: 2s
+      retries: 10

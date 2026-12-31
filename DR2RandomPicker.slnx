@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DR2RandomPicker/DR2RandomPicker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DR2RandomPicker.Tests/DR2RandomPicker.Tests.csproj" />
+  </Folder>
+</Solution>

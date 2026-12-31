@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="Draw" xml:space="preserve"><value>Ziehen</value></data>
+  <data name="Options" xml:space="preserve"><value>Ziehungseinstellungen</value></data>
+  <data name="DrawWhat" xml:space="preserve"><value>Was ziehen</value></data>
+  <data name="CarMode_Car" xml:space="preserve"><value>Einzelnes Auto</value></data>
+  <data name="CarMode_Class" xml:space="preserve"><value>Klasse</value></data>
+  <data name="Countries" xml:space="preserve"><value>Länder</value></data>
+  <data name="TracksPerCountry" xml:space="preserve"><value>Strecken pro Land</value></data>
+  <data name="ConditionsMode" xml:space="preserve"><value>Bedingungen</value></data>
+  <data name="ConditionsMode_TimeTrial" xml:space="preserve"><value>Zeitfahren</value></data>
+  <data name="ConditionsMode_CustomEvent" xml:space="preserve"><value>Eigenes Event</value></data>
+  <data name="Result" xml:space="preserve"><value>Ergebnis</value></data>
+  <data name="NoResult" xml:space="preserve"><value>Drücke auf Ziehen, um zu starten.</value></data>
+  <data name="ResultDiscipline" xml:space="preserve"><value>Disziplin</value></data>
+  <data name="ResultClass" xml:space="preserve"><value>Klasse</value></data>
+  <data name="ResultCar" xml:space="preserve"><value>Auto</value></data>
+  <data name="ResultTrack" xml:space="preserve"><value>Strecke</value></data>
+  <data name="ResultConditions" xml:space="preserve"><value>Bedingungen</value></data>
+  <data name="RerollCar" xml:space="preserve"><value>Auto neu ziehen</value></data>
+  <data name="RerollClass" xml:space="preserve"><value>Klasse neu ziehen</value></data>
+  <data name="RerollCountry" xml:space="preserve"><value>Land neu ziehen: {0}</value></data>
+  <data name="RerollTrack" xml:space="preserve"><value>Strecke neu ziehen: {0}</value></data>
+  <data name="NoAlternative" xml:space="preserve"><value>Im Pool ist keine Alternative verfügbar.</value></data>
+  <data name="FewerTracks" xml:space="preserve"><value>Verfügbare Strecken: {0} von {1} angefragt.</value></data>
+  <data name="PoolEmpty" xml:space="preserve"><value>Der Pool ist leer: Füge mindestens ein Auto und eine Strecke derselben Disziplin hinzu.</value></data>
+  <data name="Exhausted" xml:space="preserve"><value>Alle Kombinationen aus Auto und Strecke im Pool wurden bereits gezogen. Lösche den Verlauf oder erweitere den Pool.</value></data>
+  <data name="History" xml:space="preserve"><value>Verlauf ({0})</value></data>
+  <data name="HistoryEmpty" xml:space="preserve"><value>Noch keine Ziehungen.</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Verlauf leeren</value></data>
+  <data name="ClearHistoryConfirm" xml:space="preserve"><value>Verlauf leeren? Bereits gezogene Kombinationen werden wieder verfügbar.</value></data>
+  <data name="Pool" xml:space="preserve"><value>Pool</value></data>
+  <data name="Cars" xml:space="preserve"><value>Autos</value></data>
+  <data name="Tracks" xml:space="preserve"><value>Strecken</value></data>
+  <data name="SelectAll" xml:space="preserve"><value>Alle auswählen</value></data>
+  <data name="ExcludeDlc" xml:space="preserve"><value>Alle DLCs ausschließen</value></data>
+  <data name="PoolGroupTitle" xml:space="preserve"><value>{0} ({1}/{2})</value></data>
+  <data name="Theme" xml:space="preserve"><value>Design</value></data>
+  <data name="Theme_System" xml:space="preserve"><value>System</value></data>
+  <data name="Theme_Light" xml:space="preserve"><value>Hell</value></data>
+  <data name="Theme_Dark" xml:space="preserve"><value>Dunkel</value></data>
+  <data name="Language" xml:space="preserve"><value>Sprache</value></data>
+  <data name="Discipline_Rally" xml:space="preserve"><value>Rally</value></data>
+  <data name="Discipline_Rallycross" xml:space="preserve"><value>Rallycross</value></data>
+  <data name="Surface_Dry" xml:space="preserve"><value>Trocken</value></data>
+  <data name="Surface_Wet" xml:space="preserve"><value>Nass</value></data>
+  <data name="Surface_Snow" xml:space="preserve"><value>Schnee</value></data>
+  <data name="Time_Daytime" xml:space="preserve"><value>Tag</value></data>
+  <data name="Time_Sunset" xml:space="preserve"><value>Sonnenuntergang</value></data>
+  <data name="Time_Dusk" xml:space="preserve"><value>Dämmerung</value></data>
+  <data name="Time_Night" xml:space="preserve"><value>Nacht</value></data>
+  <data name="Weather_Clear" xml:space="preserve"><value>Klar</value></data>
+  <data name="Weather_PartlyCloudy" xml:space="preserve"><value>Teilweise bewölkt</value></data>
+  <data name="Weather_Cloudy" xml:space="preserve"><value>Bewölkt</value></data>
+  <data name="Weather_Overcast" xml:space="preserve"><value>Bedeckt</value></data>
+  <data name="Weather_LightShowers" xml:space="preserve"><value>Leichte Schauer</value></data>
+  <data name="Weather_Showers" xml:space="preserve"><value>Schauer</value></data>
+  <data name="Weather_LightRain" xml:space="preserve"><value>Leichter Regen</value></data>
+  <data name="Weather_Rain" xml:space="preserve"><value>Regen</value></data>
+  <data name="Weather_HeavyRain" xml:space="preserve"><value>Starker Regen</value></data>
+  <data name="Weather_LightSnow" xml:space="preserve"><value>Leichter Schnee</value></data>
+  <data name="Weather_HeavySnow" xml:space="preserve"><value>Starker Schnee</value></data>
+  <data name="Country_Argentina" xml:space="preserve"><value>Argentinien</value></data>
+  <data name="Country_Australia" xml:space="preserve"><value>Australien</value></data>
+  <data name="Country_NewZealand" xml:space="preserve"><value>Neuseeland</value></data>
+  <data name="Country_Spain" xml:space="preserve"><value>Spanien</value></data>
+  <data name="Country_USA" xml:space="preserve"><value>USA</value></data>
+  <data name="Country_Poland" xml:space="preserve"><value>Polen</value></data>
+  <data name="Country_Monaco" xml:space="preserve"><value>Monaco</value></data>
+  <data name="Country_Sweden" xml:space="preserve"><value>Schweden</value></data>
+  <data name="Country_Germany" xml:space="preserve"><value>Deutschland</value></data>
+  <data name="Country_Finland" xml:space="preserve"><value>Finnland</value></data>
+  <data name="Country_Greece" xml:space="preserve"><value>Griechenland</value></data>
+  <data name="Country_Wales" xml:space="preserve"><value>Wales</value></data>
+  <data name="Country_Scotland" xml:space="preserve"><value>Schottland</value></data>
+  <data name="Country_UAE" xml:space="preserve"><value>Vereinigte Arabische Emirate</value></data>
+  <data name="Country_Belgium" xml:space="preserve"><value>Belgien</value></data>
+  <data name="Country_Canada" xml:space="preserve"><value>Kanada</value></data>
+  <data name="Country_England" xml:space="preserve"><value>England</value></data>
+  <data name="Country_France" xml:space="preserve"><value>Frankreich</value></data>
+  <data name="Country_Latvia" xml:space="preserve"><value>Lettland</value></data>
+  <data name="Country_Norway" xml:space="preserve"><value>Norwegen</value></data>
+  <data name="Country_Portugal" xml:space="preserve"><value>Portugal</value></data>
+  <data name="Country_SouthAfrica" xml:space="preserve"><value>Südafrika</value></data>
+</root>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="Draw" xml:space="preserve"><value>抽選</value></data>
+  <data name="Options" xml:space="preserve"><value>抽選設定</value></data>
+  <data name="DrawWhat" xml:space="preserve"><value>抽選対象</value></data>
+  <data name="CarMode_Car" xml:space="preserve"><value>単一のカー</value></data>
+  <data name="CarMode_Class" xml:space="preserve"><value>クラス</value></data>
+  <data name="Countries" xml:space="preserve"><value>国数</value></data>
+  <data name="TracksPerCountry" xml:space="preserve"><value>国ごとのコース数</value></data>
+  <data name="ConditionsMode" xml:space="preserve"><value>条件</value></data>
+  <data name="ConditionsMode_TimeTrial" xml:space="preserve"><value>タイムトライアル</value></data>
+  <data name="ConditionsMode_CustomEvent" xml:space="preserve"><value>カスタムイベント</value></data>
+  <data name="Result" xml:space="preserve"><value>結果</value></data>
+  <data name="NoResult" xml:space="preserve"><value>開始するには抽選を押してください。</value></data>
+  <data name="ResultDiscipline" xml:space="preserve"><value>種目</value></data>
+  <data name="ResultClass" xml:space="preserve"><value>クラス</value></data>
+  <data name="ResultCar" xml:space="preserve"><value>カー</value></data>
+  <data name="ResultTrack" xml:space="preserve"><value>コース</value></data>
+  <data name="ResultConditions" xml:space="preserve"><value>条件</value></data>
+  <data name="RerollCar" xml:space="preserve"><value>カーを引き直す</value></data>
+  <data name="RerollClass" xml:space="preserve"><value>クラスを引き直す</value></data>
+  <data name="RerollCountry" xml:space="preserve"><value>国を引き直す: {0}</value></data>
+  <data name="RerollTrack" xml:space="preserve"><value>コースを引き直す: {0}</value></data>
+  <data name="NoAlternative" xml:space="preserve"><value>プール内に代わりの候補がありません。</value></data>
+  <data name="FewerTracks" xml:space="preserve"><value>利用可能なコース: 要求{1}件中{0}件。</value></data>
+  <data name="PoolEmpty" xml:space="preserve"><value>プールが空です: 同じ種目のカーとコースを少なくとも1つずつ含めてください。</value></data>
+  <data name="Exhausted" xml:space="preserve"><value>プール内のカーとコースの組み合わせはすべて抽選済みです。履歴を消去するか、プールを広げてください。</value></data>
+  <data name="History" xml:space="preserve"><value>履歴 ({0})</value></data>
+  <data name="HistoryEmpty" xml:space="preserve"><value>まだ抽選していません。</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>履歴を消去</value></data>
+  <data name="ClearHistoryConfirm" xml:space="preserve"><value>履歴を消去しますか？ 抽選済みの組み合わせは再び利用可能になります。</value></data>
+  <data name="Pool" xml:space="preserve"><value>プール</value></data>
+  <data name="Cars" xml:space="preserve"><value>カー</value></data>
+  <data name="Tracks" xml:space="preserve"><value>コース</value></data>
+  <data name="SelectAll" xml:space="preserve"><value>すべて選択</value></data>
+  <data name="ExcludeDlc" xml:space="preserve"><value>すべての DLC を除外</value></data>
+  <data name="PoolGroupTitle" xml:space="preserve"><value>{0} ({1}/{2})</value></data>
+  <data name="Theme" xml:space="preserve"><value>テーマ</value></data>
+  <data name="Theme_System" xml:space="preserve"><value>システム</value></data>
+  <data name="Theme_Light" xml:space="preserve"><value>ライト</value></data>
+  <data name="Theme_Dark" xml:space="preserve"><value>ダーク</value></data>
+  <data name="Language" xml:space="preserve"><value>言語</value></data>
+  <data name="Discipline_Rally" xml:space="preserve"><value>ラリー</value></data>
+  <data name="Discipline_Rallycross" xml:space="preserve"><value>ラリークロス</value></data>
+  <data name="Surface_Dry" xml:space="preserve"><value>ドライ</value></data>
+  <data name="Surface_Wet" xml:space="preserve"><value>ウェット</value></data>
+  <data name="Surface_Snow" xml:space="preserve"><value>雪</value></data>
+  <data name="Time_Daytime" xml:space="preserve"><value>日中</value></data>
+  <data name="Time_Sunset" xml:space="preserve"><value>夕焼け</value></data>
+  <data name="Time_Dusk" xml:space="preserve"><value>薄暮</value></data>
+  <data name="Time_Night" xml:space="preserve"><value>夜</value></data>
+  <data name="Weather_Clear" xml:space="preserve"><value>快晴</value></data>
+  <data name="Weather_PartlyCloudy" xml:space="preserve"><value>一部曇り</value></data>
+  <data name="Weather_Cloudy" xml:space="preserve"><value>曇り</value></data>
+  <data name="Weather_Overcast" xml:space="preserve"><value>厚い雲</value></data>
+  <data name="Weather_LightShowers" xml:space="preserve"><value>弱いにわか雨</value></data>
+  <data name="Weather_Showers" xml:space="preserve"><value>にわか雨</value></data>
+  <data name="Weather_LightRain" xml:space="preserve"><value>弱い雨</value></data>
+  <data name="Weather_Rain" xml:space="preserve"><value>雨</value></data>
+  <data name="Weather_HeavyRain" xml:space="preserve"><value>激しい雨</value></data>
+  <data name="Weather_LightSnow" xml:space="preserve"><value>弱い雪</value></data>
+  <data name="Weather_HeavySnow" xml:space="preserve"><value>激しい雪</value></data>
+  <data name="Country_Argentina" xml:space="preserve"><value>アルゼンチン</value></data>
+  <data name="Country_Australia" xml:space="preserve"><value>オーストラリア</value></data>
+  <data name="Country_NewZealand" xml:space="preserve"><value>ニュージーランド</value></data>
+  <data name="Country_Spain" xml:space="preserve"><value>スペイン</value></data>
+  <data name="Country_USA" xml:space="preserve"><value>アメリカ</value></data>
+  <data name="Country_Poland" xml:space="preserve"><value>ポーランド</value></data>
+  <data name="Country_Monaco" xml:space="preserve"><value>モナコ</value></data>
+  <data name="Country_Sweden" xml:space="preserve"><value>スウェーデン</value></data>
+  <data name="Country_Germany" xml:space="preserve"><value>ドイツ</value></data>
+  <data name="Country_Finland" xml:space="preserve"><value>フィンランド</value></data>
+  <data name="Country_Greece" xml:space="preserve"><value>ギリシャ</value></data>
+  <data name="Country_Wales" xml:space="preserve"><value>ウェールズ</value></data>
+  <data name="Country_Scotland" xml:space="preserve"><value>スコットランド</value></data>
+  <data name="Country_UAE" xml:space="preserve"><value>アラブ首長国連邦</value></data>
+  <data name="Country_Belgium" xml:space="preserve"><value>ベルギー</value></data>
+  <data name="Country_Canada" xml:space="preserve"><value>カナダ</value></data>
+  <data name="Country_England" xml:space="preserve"><value>イングランド</value></data>
+  <data name="Country_France" xml:space="preserve"><value>フランス</value></data>
+  <data name="Country_Latvia" xml:space="preserve"><value>ラトビア</value></data>
+  <data name="Country_Norway" xml:space="preserve"><value>ノルウェー</value></data>
+  <data name="Country_Portugal" xml:space="preserve"><value>ポルトガル</value></data>
+  <data name="Country_SouthAfrica" xml:space="preserve"><value>南アフリカ</value></data>
+</root>

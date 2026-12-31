@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.BlazorWebAssembly">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <OverrideHtmlAssetPlaceholders>true</OverrideHtmlAssetPlaceholders>
+    <!-- No ICU data in the bundle. -->
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <RunAOTCompilation>false</RunAOTCompilation>
+    <PublishTrimmed>true</PublishTrimmed>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.16" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="10.0.16" PrivateAssets="all" />
+    <PackageReference Include="MudBlazor" Version="9.17.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Every language ships in the main assembly, so switching needs no download or reload. -->
+    <EmbeddedResource Update="Resources\Strings.*.resx" WithCulture="false" LogicalName="DR2RandomPicker.Resources.%(Filename).resources" />
+  </ItemGroup>
+
+</Project>

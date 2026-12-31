@@ -1,0 +1,8 @@
+@if (Catalog.Dlc.Contains(Key))
+{
+    <MudChip T="string" Size="Size.Small" Class="my-0">DLC</MudChip>
+}
+
+@code {
+    [Parameter, EditorRequired] public string Key { get; set; } = "";
+}
