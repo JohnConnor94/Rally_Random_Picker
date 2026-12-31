@@ -2,6 +2,8 @@
 
 Can't decide what to drive in **DiRT Rally 2.0**? Press one button and get a random car, random tracks and random conditions, then set up the event in the game.
 
+**Try it online: <https://johnconnor94.github.io/DR2_Random_Picker/>**
+
 DR2 Random Picker is a small web app that runs entirely in your browser. There is no account and no server-side data: your settings and history stay in your browser's local storage.
 
 > [!NOTE]
@@ -35,7 +37,7 @@ Don't like part of the result? Reroll only the car, one country or one track, an
 Get the code first:
 
 ```sh
-git clone <repository-url>
+git clone https://github.com/JohnConnor94/DR2_Random_Picker.git
 cd DR2_Random_Picker
 ```
 
