@@ -2,7 +2,7 @@
 
 Can't decide what to drive in **DiRT Rally**, **DiRT Rally 2.0**, **Assetto Corsa Rally** or **EA SPORTS WRC**? Press one button and get a random car, random tracks and random conditions, then set up the event in the game.
 
-**Try it online: <https://johnconnor94.github.io/DR2_Random_Picker/>**
+**Try it online: <https://johnconnor94.github.io/Rally_Random_Picker/>**
 
 Rally Random Picker is a small web app that runs entirely in your browser. Each game has its own tab, settings and history. There is no account and no server-side data: your settings and history stay in your browser's local storage.
 
@@ -37,8 +37,8 @@ Don't like part of the result? Reroll only the car, one country or one track, an
 Get the code first:
 
 ```sh
-git clone https://github.com/JohnConnor94/DR2_Random_Picker.git
-cd DR2_Random_Picker
+git clone https://github.com/JohnConnor94/Rally_Random_Picker.git
+cd Rally_Random_Picker
 ```
 
 Then choose one of the two options.
